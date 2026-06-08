@@ -1,0 +1,194 @@
+/* ============================================================
+   TEMA ALEXANDER CLOTHING STORE — Panel Administrativo
+   Color base: #c0392b (rojo) / #8b0000 (rojo oscuro)
+   ============================================================ */
+
+:root {
+    --ac-red:       #c0392b;
+    --ac-red-dark:  #8b0000;
+    --ac-red-deep:  #5c0000;
+    --ac-red-light: rgba(192, 57, 43, .12);
+}
+
+/* ---------- SIDEBAR ---------- */
+.main-sidebar {
+    background: linear-gradient(180deg, #7b0000 0%, #4a0000 100%) !important;
+    box-shadow: 3px 0 12px rgba(0,0,0,.35) !important;
+}
+
+.sidebar-dark-primary .brand-link {
+    background: rgba(0, 0, 0, .30) !important;
+    border-bottom: 1px solid rgba(255,255,255,.08) !important;
+    padding: 1rem 1.25rem !important;
+}
+
+.brand-text {
+    color: #fff !important;
+    font-weight: 700 !important;
+    font-size: 1.05rem !important;
+    letter-spacing: .4px;
+}
+
+/* Texto e íconos del menú */
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link {
+    color: rgba(255, 255, 255, .75) !important;
+    border-radius: 6px !important;
+    margin: 2px 8px !important;
+    transition: background .18s, color .18s !important;
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link:hover {
+    background: rgba(255, 255, 255, .12) !important;
+    color: #fff !important;
+}
+
+/* Item activo */
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active {
+    background: var(--ac-red) !important;
+    color: #fff !important;
+    box-shadow: 0 3px 10px rgba(192, 57, 43, .45) !important;
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active .nav-icon {
+    color: #fff !important;
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link .nav-icon {
+    color: rgba(255,255,255,.6) !important;
+}
+
+/* ---------- NAVBAR ---------- */
+.main-header.navbar {
+    border-bottom: 3px solid var(--ac-red) !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,.1) !important;
+}
+
+.main-header .nav-link {
+    color: #333 !important;
+}
+
+.main-header .nav-link.text-danger {
+    color: var(--ac-red) !important;
+    font-weight: 600;
+}
+
+.main-header .nav-link.text-danger:hover {
+    color: var(--ac-red-dark) !important;
+}
+
+/* ---------- BOTONES ---------- */
+.btn-primary {
+    background-color: var(--ac-red) !important;
+    border-color: var(--ac-red-dark) !important;
+    font-weight: 600 !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: var(--ac-red-dark) !important;
+    border-color: var(--ac-red-deep) !important;
+    box-shadow: 0 0 0 .2rem rgba(192, 57, 43, .35) !important;
+}
+
+/* ---------- CONTENT HEADER ---------- */
+.content-header {
+    padding: 1rem 1.5rem !important;
+    border-left: 4px solid var(--ac-red);
+    margin-bottom: .5rem;
+}
+
+.card-title-page {
+    font-weight: 700;
+    color: var(--ac-red-dark);
+    font-size: 1.4rem;
+}
+
+/* ---------- CARDS ---------- */
+.card {
+    border-radius: 10px !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,.08) !important;
+    border: none !important;
+}
+
+.card-header {
+    background: #fff !important;
+    border-bottom: 2px solid var(--ac-red-light) !important;
+    font-weight: 600;
+}
+
+/* Cards del dashboard */
+.small-box {
+    border-radius: 10px !important;
+    overflow: hidden;
+}
+
+.small-box.bg-info    { background: linear-gradient(135deg, #c0392b, #8b0000) !important; }
+.small-box.bg-success { background: linear-gradient(135deg, #a93226, #7b241c) !important; }
+.small-box.bg-warning { background: linear-gradient(135deg, #922b21, #6e1f1a) !important; }
+.small-box.bg-danger  { background: linear-gradient(135deg, #78281f, #5c1212) !important; }
+
+/* ---------- TABLA ---------- */
+.table thead th {
+    background: var(--ac-red-light) !important;
+    color: var(--ac-red-dark) !important;
+    font-weight: 700;
+    border-top: none !important;
+    border-bottom: 2px solid var(--ac-red) !important;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+}
+
+/* ---------- MODALES ---------- */
+.modal-header {
+    background: linear-gradient(135deg, var(--ac-red), var(--ac-red-dark)) !important;
+    color: #fff !important;
+    border-radius: 6px 6px 0 0;
+}
+
+.modal-title {
+    color: #fff !important;
+    font-weight: 700;
+}
+
+.modal-header .close {
+    color: #fff !important;
+    opacity: .8;
+}
+
+.modal-header .close:hover {
+    opacity: 1;
+}
+
+/* ---------- FOOTER ---------- */
+.main-footer {
+    border-top: 2px solid var(--ac-red) !important;
+    color: #555;
+    font-size: .85rem;
+}
+
+.main-footer strong {
+    color: var(--ac-red-dark);
+}
+
+/* ---------- IMAGEN MINIATURA ---------- */
+.img-mini {
+    height: 42px;
+    width: 42px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid var(--ac-red-light);
+}
+
+/* ---------- FORMULARIOS (focus rojo) ---------- */
+.form-control:focus {
+    border-color: var(--ac-red) !important;
+    box-shadow: 0 0 0 .2rem var(--ac-red-light) !important;
+}
+
+/* ---------- BADGES / ESTADOS ---------- */
+.badge-warning { background-color: #e67e22 !important; }
+.badge-success { background-color: #27ae60 !important; }
+.badge-danger  { background-color: var(--ac-red) !important; }

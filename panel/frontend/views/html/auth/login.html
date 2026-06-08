@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Panel Alexander</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', sans-serif;
+            background: url('../../../fondo.jpeg') center center / cover no-repeat fixed;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(120, 0, 0, 0.82) 0%, rgba(60, 0, 0, 0.88) 100%);
+            z-index: 0;
+        }
+
+        .login-wrapper {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 420px;
+            padding: 1rem;
+        }
+
+        .login-card {
+            background: rgba(255, 255, 255, 0.97);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+        }
+
+        .login-card h2 {
+            text-align: center;
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #8b0000;
+            margin-bottom: .3rem;
+            letter-spacing: .5px;
+        }
+
+        .login-card .subtitle {
+            text-align: center;
+            font-size: .78rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: #555;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+        }
+
+        .input-group {
+            position: relative;
+            margin-bottom: 1.2rem;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: .8rem 1rem .8rem 2.8rem;
+            border: 1.5px solid #ddd;
+            border-radius: 8px;
+            font-size: .95rem;
+            color: #333;
+            background: #fff;
+            outline: none;
+            transition: border-color .25s, box-shadow .25s;
+        }
+
+        .input-group input:focus {
+            border-color: #c0392b;
+            box-shadow: 0 0 0 3px rgba(192, 57, 43, .15);
+        }
+
+        .input-group input::placeholder { color: #aaa; }
+
+        .input-group .icon {
+            position: absolute;
+            left: .9rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #c0392b;
+            font-size: .9rem;
+        }
+
+        .btn-login {
+            width: 100%;
+            padding: .85rem;
+            background: linear-gradient(135deg, #c0392b, #8b0000);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: .95rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            margin-top: .4rem;
+            transition: opacity .2s, transform .15s;
+        }
+
+        .btn-login:hover  { opacity: .9; transform: translateY(-1px); }
+        .btn-login:active { opacity: 1;  transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+<div class="login-wrapper">
+    <div class="login-card">
+        <h2>Iniciar Sesión</h2>
+        <p class="subtitle">Alexander Clothing Store</p>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <i class="fas fa-envelope icon"></i>
+                <input type="email" id="correo" placeholder="Correo" required autofocus>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-lock icon"></i>
+                <input type="password" id="contrasena" placeholder="Contraseña" required>
+            </div>
+            <button type="submit" class="btn-login">Ingresar</button>
+        </form>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="../../js/config.js"></script>
+<script src="../../js/api.js"></script>
+<script src="../../js/auth/login.js"></script>
+</body>
+</html>

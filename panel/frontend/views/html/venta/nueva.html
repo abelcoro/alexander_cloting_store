@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva venta - Panel Alexander</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/css/adminlte.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
+    <link rel="stylesheet" href="../../css/estilos.css">
+</head>
+<body class="hold-transition sidebar-mini layout-fixed">
+<div class="wrapper">
+    <nav id="navbar"></nav>
+    <aside id="sidebar"></aside>
+    <div class="content-wrapper">
+        <section class="content-header"><h1 class="card-title-page">Nueva venta</h1></section>
+        <section class="content">
+            <div class="row">
+                <!-- Catálogo -->
+                <div class="col-md-7">
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="form-inline">
+                                <label class="mr-2">Filtrar por categoría:</label>
+                                <select id="filtroCategoria" class="form-control" onchange="cargarProductos()">
+                                    <option value="">Todas</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="card-body table-responsive p-0" style="max-height:460px;">
+                            <table class="table table-hover text-nowrap">
+                                <thead><tr><th>Producto</th><th>Precio</th><th>Stock</th><th>Cant.</th><th></th></tr></thead>
+                                <tbody id="catalogo"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <!-- Carrito -->
+                <div class="col-md-5">
+                    <div class="card">
+                        <div class="card-header"><h3 class="card-title">Detalle de la venta</h3></div>
+                        <div class="card-body table-responsive p-0">
+                            <table class="table table-sm">
+                                <thead><tr><th>Producto</th><th>Cant.</th><th>Subtotal</th><th></th></tr></thead>
+                                <tbody id="carrito"></tbody>
+                            </table>
+                        </div>
+                        <div class="card-footer">
+                            <h4 class="text-right">Total: <span id="total">Bs. 0.00</span></h4>
+                            <button class="btn btn-success btn-block" onclick="registrar()"><i class="fas fa-check"></i> Registrar venta</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer class="main-footer text-center"><strong>Alexander Clothing Store</strong> — Panel</footer>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="../../js/config.js"></script>
+<script src="../../js/api.js"></script>
+<script src="../../js/auth.js"></script>
+<script src="../../js/layout.js"></script>
+<script src="../../js/venta/nueva.js"></script>
+</body>
+</html>

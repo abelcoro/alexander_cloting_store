@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Alexander Clothing</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
+    <link rel="stylesheet" href="../../css/estilos.css">
+</head>
+<body class="auth-bg">
+
+<div class="auth-wrapper">
+    <div class="auth-card">
+        <h2>Iniciar Sesión</h2>
+        <p class="subtitle">Alexander Clothing Store</p>
+
+        <form id="form">
+            <div class="auth-input-group">
+                <i class="fas fa-envelope icon"></i>
+                <input type="email" id="correo" placeholder="Correo electrónico" required autofocus>
+            </div>
+            <div class="auth-input-group">
+                <i class="fas fa-lock icon"></i>
+                <input type="password" id="contrasena" placeholder="Contraseña" required>
+            </div>
+            <button type="submit" class="btn-auth">Ingresar</button>
+        </form>
+
+        <p class="auth-footer-link">¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="../../js/config.js"></script>
+<script src="../../js/api.js"></script>
+<script src="../../js/tienda.js"></script>
+<script src="../../js/auth/login.js"></script>
+</body>
+</html>
